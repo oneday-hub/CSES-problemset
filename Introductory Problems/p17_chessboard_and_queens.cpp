@@ -58,4 +58,4 @@ int main() {
     place(0, grid);
     cout << ans << endl;
     return 0;
-}
+} 
